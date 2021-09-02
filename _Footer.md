@@ -1,0 +1,1 @@
+[깃허브 데스크탑 사용법](https://dreamverse.tistory.com/6)
